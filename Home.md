@@ -32,6 +32,8 @@ Los campos de la derecha se han autocompletado de manera automático. Grabaremos
 
 Podemos probar que va todo bien con el botón *SAP Gateway Client* (en el recuadro inferior izquierdo que pone *ICF Nodes*). Este botón abrirá un nuevo modo donde introduciremos la siguiente url */sap/opu/odata/sap/ZSAP_TOOLS_CORE_SRV/$metadata* en el campo *Request URI* y ejecutaremos. En el panel de la derecha nos tiene que salir las entities definidas.
 
+Para probar el metada del servicio de transporte de ordenes */sap/opu/odata/sap/ZSAP_TOOLS_TRANS_ORDER_SRV/$metadata*.
+
 # Utilidades
 
 ## Saber la URL del servidor de SAP
