@@ -26,7 +26,7 @@ Iremos a la transacción */IWFND/MAINT_SERVICE* y en el listado localizar los se
 
 Una vez introducido los datos pulsaremos *Enter* y nos saldrá esto (ejemplo del servicio principal):
 
-![Alias servicio](https://github.com/irodrigob/abap-sap-tools-core/blob/main/docs/alias_servicio_gw.png)
+![Alias servicio](https://github.com/irodrigob/abap-sap-tools/blob/main/docs/alias_servicio_gw.png)
 
 Los campos de la derecha se han autocompletado de manera automático. Grabaremos los datos, nos pedirá orden de Customizing, e iremos a la pantalla anterior.
 
